@@ -1,0 +1,23 @@
+aid: louez-io
+name: Louez
+description: 'Louez is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/louez-io/apis.yml
+x-type: company
+x-source: harvest:mcp-registry
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://louez.io/
